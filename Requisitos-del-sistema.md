@@ -1,4 +1,4 @@
-I. Requisitos funcionales
+**I. Requisitos funcionales**
 
 El prototipo refleja un análisis orientado a objetos consistente con la lógica el problema propuesto e implementa un diseño orientado a objetos consistente con la lógica de la solución propuesta.
 
@@ -8,12 +8,12 @@ El prototipo cuenta con una interfaz gráfica basada en SWING que faliclita la i
 
 El prototipo implementa un ambiente dinámico utilizando método de concurrencia basados en hilos de cómputo. II. Historias de usuario
 
-PLANTILLA HISTORIA DE USUARIO: Yo como un [Rol], necesito [Descripción de la funcionalidad], con la finalidad de [Descripción de la consecuencia].
+**PLANTILLA HISTORIA DE USUARIO**: Yo como un [Rol], necesito [Descripción de la funcionalidad], con la finalidad de [Descripción de la consecuencia].
 
-II.1 Historias de usuario-administrador
+**II.1 Historias de usuario-administrador**
 
 Yo como un ADMINISTRADOR, necesito [Descripción de la funcionalidad], con la finalidad de [Descripción de la consecuencia].
 
-II.2 Historias de usuario-cliente
+**II.2 Historias de usuario-cliente**
 
 Yo como un CLIENTE, necesito [Descripción de la funcionalidad], con la finalidad de [Descripción de la consecuencia].
