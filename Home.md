@@ -1,13 +1,12 @@
-Bienvenidos al proyecto de ejemplo.
+Bienvenidos al humilde pero brillante juego de Conecta4.
 
 # I Introducción
 
-Pendiente.
-
+Este proyecto se basa en un juego de destreza y a la vez de razonamiento lógico. El juego se llama Conecta 4 y consiste en conectar cuatro fichas del mismo color de forma horizontal, vertical o diagonal en un tablero de 6x7, compitiendo contra otra persona que intentara lograr lo mismo.
 
 # II Objetivo
 
-Desarrollar un prototipo de una aplicación cliente-servidor que implemente un juego donde múltiples clientes puedan interactuar y/o colaborar dentro de él de acuerdo a una configuración establecida por un administrador. 
+El principal objetivo es desarrollar una aplicación que utilice como base el modelo cliente-servidor para que la aplicación pueda ser utilizada en dos computadoras diferentes al mismo tiempo. Un objetivo secundario es la implementación de serialización para que el cliente y el servidor puedan acceder a un archivo con información útil respecto a la funcionalidad de la aplicación.
 
 # III. Requisitos para el prototipo.
 1. [[Requisitos del sistema]].
