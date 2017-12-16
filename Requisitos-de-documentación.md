@@ -1,7 +1,7 @@
 # I. Manual para el jugador (USUARIO-CLIENTE).
 
 ## I.1 Introducción.
-El Usuario-Cliente sera el segundo jugador del juego. Este jugador estara restringido a ciertas opciones. Por ejemplo, no podrá agregar o eliminar usuarios. 
+El Usuario-Cliente sera el segundo jugador del juego. Este jugador estará restringido a ciertas opciones. Por ejemplo, no podrá agregar o eliminar usuarios. 
 
 Este juego es de razonamiento lógico ya que el usuario debe escoger sabiamente donde colocara su ficha para evitar que el segundo jugador no pueda ganar el juego, o bien debe escoger con estrategia donde colocara su ficha para así mismo comenzar a construir una jugada que lo llevara la victoria.
 ^^^ESTO NO VA AQUI^^^
@@ -73,3 +73,22 @@ Se debe tomar en cuenta que la partida actual se perderá y tu puntuaje quedara 
 ## III.3 Especificaciones técnicas.
 
 ## III.4 Instrucciones para el programador.
+Si se quisiera modificar alguna parte de la aplicacion, se debe saber que existen dos paquetes con clases.
+El paquete "conecta4" contiene todas las clases de la aplicación con terminación .java:
+* Aboutus: Contiene la información de los programadores que desarrollaron la aplicacion.
+* Estadisticas: Contiene los puntuajes de los jugadores que están registrados. Solo los mas altos puntuajes aparecen en esta pantalla.
+* Ficha: Contiene parámetros de la ficha.
+* Instrucciones: Contiene las instrucciones del juego.
+* Main: Es la clase principal con la que correrán todas las anteriores y siguientes.
+* Musica: Es la clase donde se controla la música de la aplicación.
+* Presentacion: Contiene la pantalla de bienvenida donde se podrá agregar usuarios y ver las estadísticas.
+* Registro: Contiene la ventana gráfica donde se podrá agregar o eliminar usuarios.
+* Tablero: Contiene la pantalla de la aplicación donde se estará jugando.
+* Usuarios: Contiene los parámetros de los jugadores registrados.
+
+El siguiente paquete se llama "logica" y contiene la clase:
+* logicaTablero: Esta clase contiene toda la lógica del juego donde se encuentran validaciones de los turnos de los jugadores, quien gana, quien pierde, etc. 
+
+Existen dos carpetas mas en este proyecto que contienen archivos que se utilizaron en el desarrollo del juego:
+* img: Esta carpeta contiene todas las imágenes e iconos de la aplicación.
+* music: Esta carpeta contiene todos los audios implementados en la aplicación.
