@@ -12,6 +12,8 @@ La única regla de este juego es que un jugador no puede "tirar" dos veces. Pero
 
 ## I.3 Instrucciones para el jugador.
 
+El Usuario-Cliente debe esperar a que el Usuario-Administrador inicie el juego. Una vez que se haya iniciado el juego, el primer turno para "tirar" la ficha sera para el Usuario-Administrador, enseguida sera el turno del Usuario-Cliente como segundo jugador.
+
 ## I.4 FAQ y resolución de problemas.
 
 1. Como puedo empezar a jugar?
