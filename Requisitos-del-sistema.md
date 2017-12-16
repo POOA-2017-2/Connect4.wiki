@@ -6,14 +6,14 @@ El prototipo sigue una arquitectura en "biblioteca de clases" y "aplicaión clie
 
 El prototipo cuenta con una interfaz gráfica basada en SWING que faliclita la interacción con el usuario. El prototipo tiene la capacidad de guardar y recuperar información utilizando técnicas de serialización e implementa métodos estándares para el usuario.
 
-El prototipo implementa un ambiente dinámico utilizando método de concurrencia basados en hilos de cómputo. II. Historias de usuario
+El prototipo implementa un ambiente dinámico utilizando método de concurrencia basados en hilos de cómputo. 
 
-**PLANTILLA HISTORIA DE USUARIO**: Yo como un [Rol], necesito [Descripción de la funcionalidad], con la finalidad de [Descripción de la consecuencia].
+**II. Historias de usuario**
 
 **II.1 Historias de usuario-administrador**
 
-Yo como un ADMINISTRADOR, necesito [Descripción de la funcionalidad], con la finalidad de [Descripción de la consecuencia].
+Yo como un ADMINISTRADOR, necesito conocer cual es la clase que se debe correr, la que contiene el Socket-Servidor y la que contiene el Socket-Cliente, con la finalidad de poder resolver cualquier problema de conexión que se pueda llegar a dar en un momento dado.
 
 **II.2 Historias de usuario-cliente**
 
-Yo como un CLIENTE, necesito [Descripción de la funcionalidad], con la finalidad de [Descripción de la consecuencia].
+Yo como un CLIENTE, necesito conocer el funcionamiento básico del juego, las reglas y restricciones de lo que no se puede hacer, con la finalidad de poder evitar problemas de uso y así poder utilizar la aplicación de una manera mas eficiente .
