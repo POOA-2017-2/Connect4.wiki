@@ -68,9 +68,48 @@ Se debe tomar en cuenta que la partida actual se perderá y tu puntuaje quedara 
 
 ## III.1 Introducción
 
+Si se desea compilar y/o correr la aplicación desde la terminal de Windows MS-DOS, se debe tomar en cuenta que este proyecto contiene mas de una clase que contiene un "main". Por lo tanto se debe 'correr' la clase "Menu.java". Si se importa a un IDE como "Eclipse" o "Netbeans", basta con correr la misma clase ya que desde ahí se invocan todas las demas clases.
+
 ## III.2 Requisitos del sistema.
 
+**Windows**
+
+* Windows 10 (8u51 y superiores)
+* Windows 8.x (escritorio)
+* Windows 7 SP1
+* Windows Vista SP2
+* Windows Server 2008 R2 SP1 (64 bits)
+* Windows Server 2012 y 2012 R2 (64 bits)
+* RAM: 128 MB
+* Espacio en disco: 124 MB para JRE; 2 MB para Java Update
+* Procesador: Mínimo Pentium 2 a 266 MHz
+* Exploradores: Internet Explorer 9 y superior, Firefox
+
+**Mac OS X**
+
+* Mac con Intel que ejecuta Mac OS X 10.8.3+, 10.9+
+* Privilegios de administrador para la instalación
+* Explorador de 64 bits
+
+**Linux**
+
+* Oracle Linux 5.5+1
+* Oracle Linux 6.x (32 bits), 6.x (64 bits)2
+* Oracle Linux 7.x (64 bits)2 (8u20 y superiores)
+* Red Hat Enterprise Linux 5.5+1, 6.x (32 bits), 6.x (64 bits)2
+* Red Hat Enterprise Linux 7.x (64 bits)2 (8u20 y superiores)
+* Suse Linux Enterprise Server 10 SP2+, 11.x
+* Suse Linux Enterprise Server 12.x (64 bits)2 (8u31 y superiores)
+* Ubuntu Linux 12.04 LTS, 13.x
+* Ubuntu Linux 14.x (8u25 y superiores)
+* Ubuntu Linux 15.04 (8u45 y superiores)
+* Ubuntu Linux 15.10 (8u65 y superiores)
+* Exploradores: Firefox
+
 ## III.3 Especificaciones técnicas.
+
+Para poder modificar este proyecto se necesita la ultima version de Java SE Development Kit de Oracle.
+Se recomienda utilizar un IDE.
 
 ## III.4 Instrucciones para el programador.
 Si se quisiera modificar alguna parte de la aplicación, se debe saber que existen dos paquetes con distintas clases.
