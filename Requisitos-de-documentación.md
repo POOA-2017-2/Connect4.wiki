@@ -73,9 +73,9 @@ Se debe tomar en cuenta que la partida actual se perderá y tu puntuaje quedara 
 ## III.3 Especificaciones técnicas.
 
 ## III.4 Instrucciones para el programador.
-Si se quisiera modificar alguna parte de la aplicacion, se debe saber que existen dos paquetes con clases.
-El paquete "conecta4" contiene todas las clases de la aplicación con terminación .java:
-* Aboutus: Contiene la información de los programadores que desarrollaron la aplicacion.
+Si se quisiera modificar alguna parte de la aplicación, se debe saber que existen dos paquetes con distintas clases.
+El paquete "conecta4" contiene la mayoría de las clases de la aplicación:
+* AboutUs: Contiene la información de los programadores que desarrollaron la aplicación.
 * Estadisticas: Contiene los puntuajes de los jugadores que están registrados. Solo los mas altos puntuajes aparecen en esta pantalla.
 * Ficha: Contiene parámetros de la ficha.
 * Instrucciones: Contiene las instrucciones del juego.
