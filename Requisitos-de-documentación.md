@@ -1,11 +1,11 @@
 # I. Manual para el jugador (USUARIO-CLIENTE).
 
 ## I.1 Introducción.
-El Usuario-Cliente sera el segundo jugador del juego. Este jugador estará restringido a ciertas opciones. Por ejemplo, no podrá agregar o eliminar usuarios.
+El Usuario-Cliente sera el segundo jugador del juego. Este jugador estará restringido a ciertas opciones de la aplicación y no podrá hacer cambios en la configuración del juego.
 
 ## I.2 Reglas del juego.
 
-La única regla de este juego es que un jugador no puede "tirar" dos veces. Pero el juego esta programado y validado para que eso no pase, así que no habrá problema. 
+La única regla de este juego es que un jugador no puede "tirar" dos veces. Pero el juego esta programado y validado para que eso no pase, así que no habrá problema. El Usuario-Cliente no podrá agregar o eliminar usuarios, solo podrá ver las estadísticas y utilizar la pestaña de Ayuda.
 
 ## I.3 Instrucciones para el jugador.
 
