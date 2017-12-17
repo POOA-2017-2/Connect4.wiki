@@ -1,10 +1,7 @@
 # I. Manual para el jugador (USUARIO-CLIENTE).
 
 ## I.1 Introducción.
-El Usuario-Cliente sera el segundo jugador del juego. Este jugador estará restringido a ciertas opciones. Por ejemplo, no podrá agregar o eliminar usuarios. 
-
-Este juego es de razonamiento lógico ya que el usuario debe escoger sabiamente donde colocara su ficha para evitar que el segundo jugador no pueda ganar el juego, o bien debe escoger con estrategia donde colocara su ficha para así mismo comenzar a construir una jugada que lo llevara la victoria.
-^^^ESTO NO VA AQUI^^^
+El Usuario-Cliente sera el segundo jugador del juego. Este jugador estará restringido a ciertas opciones. Por ejemplo, no podrá agregar o eliminar usuarios.
 
 ## I.2 Reglas del juego.
 
